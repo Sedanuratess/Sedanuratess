@@ -50,11 +50,11 @@ Fırat Üniversitesi Bilgisayar Mühendisliği mezunuyum. Açık veri setleri ü
 
 ---
 
-### 📊 Kodlama Metriklerim & Dil Dağılımı
+### 📊 Hesabımın İstatistikleri & Dil Dağılımı
 
 <div align="center">
-  <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sedanuratess&layout=donut&locale=tr&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=e2e8f0&bg_color=0f172a" />
-  <img height="185" src="https://github-readme-stats.vercel.app/api?username=Sedanuratess&show_icons=true&locale=tr&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0&bg_color=0f172a" />
+  <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sedanuratess&layout=donut&locale=tr&custom_title=Dil%20Dağılımım&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=e2e8f0&bg_color=0f172a" />
+  <img height="185" src="https://github-readme-stats.vercel.app/api?username=Sedanuratess&show_icons=true&locale=tr&custom_title=Hesabımın%20İstatistikleri&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0&bg_color=0f172a" />
 </div>
 
 <br/>
@@ -64,5 +64,5 @@ Fırat Üniversitesi Bilgisayar Mühendisliği mezunuyum. Açık veri setleri ü
   <br/>
   <img height="165" src="https://streak-stats.demolab.com?user=Sedanuratess&locale=tr&theme=tokyonight&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&background=0f172a" />
   <br/><br/>
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sedanuratess&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sedanuratess&custom_title=Katkı%20Aktivite%20Grafiğim&theme=tokyo-night&hide_border=true&area=true" />
 </details>
