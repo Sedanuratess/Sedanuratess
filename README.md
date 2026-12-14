@@ -50,11 +50,19 @@ Fırat Üniversitesi Bilgisayar Mühendisliği mezunuyum. Açık veri setleri ü
 
 ---
 
-### 📈 GitHub İstatistikleri
+### 📊 Kodlama Metriklerim & Dil Dağılımı
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sedanuratess&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sedanuratess&layout=compact&theme=tokyonight&hide_border=true" />
-  <br/>
-  <img height="165" src="https://streak-stats.demolab.com?user=Sedanuratess&theme=tokyonight&hide_border=true" />
+  <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sedanuratess&layout=donut&locale=tr&theme=tokyonight&hide_border=true&title_color=38bdf8&text_color=e2e8f0&bg_color=0f172a" />
+  <img height="185" src="https://github-readme-stats.vercel.app/api?username=Sedanuratess&show_icons=true&locale=tr&theme=tokyonight&hide_border=true&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0&bg_color=0f172a" />
 </div>
+
+<br/>
+
+<details align="center">
+  <summary><b>📈 Detaylı Katkı Grafiği ve Günlük Seri İstatistiklerini Gör (Tıkla)</b></summary>
+  <br/>
+  <img height="165" src="https://streak-stats.demolab.com?user=Sedanuratess&locale=tr&theme=tokyonight&hide_border=true&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&background=0f172a" />
+  <br/><br/>
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sedanuratess&theme=tokyo-night&hide_border=true&area=true" />
+</details>
